@@ -29,7 +29,7 @@ window.PORTFOLIO_DATA = {
   education: {
     school: "University of Michigan",
     degree: "Bachelor of Science and Engineering in Computer Science",
-    period: "Expected May 2026",
+    period: "May 2026",
     location: "Ann Arbor, MI",
     coursework: [
       "Data Structures and Algorithms",

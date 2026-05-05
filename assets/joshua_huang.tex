@@ -1,0 +1,107 @@
+\documentclass[10pt,a4paper,sans]{moderncv}
+
+\moderncvstyle{banking}
+\moderncvcolor{blue}
+
+\usepackage[scale=0.67, top=0.2in, bottom=0.2in, left=0.15in, right=0.15in]{geometry}
+\usepackage{multicol}
+\usepackage{enumitem}
+\AtBeginDocument{\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    urlcolor=blue
+}}
+
+\renewcommand{\rmdefault}{ppl}
+\renewcommand{\smallskipamount}{0.1em}
+\renewcommand{\medskipamount}{0.2em}
+\renewcommand{\bigskipamount}{0.3em}
+\setlist[itemize]{nosep,leftmargin=*}
+
+\pagestyle{empty}
+
+\name{Joshua}{Huang}
+\title{Software Engineer}
+\phone[mobile]{(248) 862-1214}
+\email{johuang50@gmail.com}
+\social[linkedin]{joshua-huang-0492931ba}
+\social[github]{johuang50}
+
+\begin{document}
+
+\makecvtitle
+\vspace{-3.6em}
+
+\cvitem{// joshua}{Problem-solving software engineer building since age 12 (blocks at 10), with full-stack-scale projects at 15; turns workflow frictions into PLM, QA, robotics, AI, and privacy-first products.}
+
+\section{Education}
+\cventry{May 2026 (Expected)}{Bachelor of Science and Engineering in Computer Science}{University of Michigan}{Ann Arbor, MI}{}{
+\textbf{Relevant Coursework:} DS\&A, Probability \& Statistics, Machine Learning, Mobile/LLM Apps, Networks, Architecture, Compilers, Linear Algebra
+}
+
+\section{Professional Experience}
+\cventry{May 2025 -- August 2025}{Software Engineering Intern}{Siemens Digital Industries Software}{Cincinnati, OH}{}{
+\begin{itemize}
+    \item Raised Teamcenter PLM Business Object lifecycle test accuracy 35\% with create/revise/delete unit and integration suites.
+    \item Improved GTest coverage 60\% for naming rules via automated gap analysis, regex edge cases, and reusable test guidance.
+\end{itemize}
+}
+
+\cventry{May 2024 -- August 2024}{Software Engineering Intern}{Starpath Robotics}{Los Angeles, CA}{}{
+\begin{itemize}
+    \item Contributed to a lunar rover prototype that earned \$500,000 from NASA's ``Break the Ice'' challenge.
+    \item Led LiDAR SLAM integration using KISS-ICP and migrated autonomy software to ROS 2.
+\end{itemize}
+}
+
+\cventry{June 2023 -- August 2023}{Full Stack Software Engineer Intern}{Fidelity Investments}{Durham, NC}{}{
+\begin{itemize}
+    \item Built a Visual Diff QA automation suite with Java Spring Boot and Selenium, increasing front-end test coverage by 40\%.
+    \item Supported Angular.js performance audits using Google Lighthouse in Agile/Scrum pipelines.
+\end{itemize}
+}
+
+\cventry{July 2021 -- June 2022}{Software Engineer Intern}{TWIG Power LLC}{Novi, MI}{}{
+\begin{itemize}
+    \item Built automated diagnostic testing tools in C\#/.NET Core and JavaFX utilities for electrical module certification and faster test-data review.
+\end{itemize}
+}
+
+\section{Selected Projects}
+\cventry{January 2026 -- Present}{Developer}{Chatter AI: LLM-Assisted Social Messaging App}{}{}{
+\begin{itemize}
+    \item Built SwiftUI real-time messaging with Ollama LLM suggestions plus a Python HTTP/2 AWS/PostgreSQL backend.
+\end{itemize}
+}
+
+\cventry{May 2025 -- Present}{Founder \& Developer}{LOA-AI: Adaptive Game AI}{}{}{
+\begin{itemize}
+    \item Built Flutter/Flask minimax game AI with alpha-beta pruning; tuned heuristics to 80\%+ win rate against experienced players.
+\end{itemize}
+}
+
+\cventry{August 2021 -- Present}{Autonomous Software Engineer -- Perception}{Michigan Mars Rover Team (MRover)}{Ann Arbor, MI}{}{
+\begin{itemize}
+    \item Developed rover perception/control pipelines and implemented RANSAC-based lander alignment, reducing operator workload by 50\%.
+\end{itemize}
+}
+
+\cventry{July 2018 -- November 2020}{Founder \& Developer}{Novi Drill Client: Design-to-Field Marching Band Tool}{Novi, MI}{}{
+\begin{itemize}
+    \item Built JavaFX/PDFBox coordinate-to-formation tool at age 15, reducing teaching time from 30 to under 6 minutes per set and sharing with Drum Corps teams.
+\end{itemize}
+}
+
+\cvitem{Additional}{\textbf{PlotWeb}: Flutter graph app for writers. \textbf{Turret Swerve Sim}: FIRST path-planning across Mac/web/Windows. \textbf{Handkerchief}: free no-ads social-good app to fight loneliness; details private.}
+
+\section{Technical Skills}
+\cvitem{Languages}{C/C++, Java, Python, Swift, SQL, C\#/.NET, Dart, JavaScript, Bash, JSON, Markdown, \LaTeX}
+\cvitem{Frameworks}{SwiftUI, Flutter, Flask, Spring Boot, JavaFX, ROS/ROS 2, GTest, JUnit, Selenium}
+\cvitem{Tools}{Teamcenter PLM, Xcode, Ollama, AWS, PostgreSQL, SQLite, Git, GitHub Copilot, Gradle, Maven, Jenkins, Jira, VS Code, Vim, SSH, WSL, Linux, Windows, macOS}
+
+\section{Awards, Leadership, and Hobbies}
+\cvitem{FIRST}{Dean's List World Championship Finalist; Allaire Medal recipient (1 of 2 globally awarded \$10,000); volunteered Java instructor; 3D-printed 4000+ face shields for healthcare workers.}
+\cvitem{Community}{58 Greene A Cappella bass (ICCA Semifinalist); Sigma Phi Epsilon founding father; Chinese Student Association Big mentor.}
+\cvitem{Builds}{Modified Toyota GR86 owner; Minecraft Java redstone/circuits automation and farm design.}
+
+\end{document}
