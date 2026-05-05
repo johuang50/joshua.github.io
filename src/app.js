@@ -817,4 +817,92 @@
   });
 
   render();
+
+  // Typewriter effect for brand
+  const brand = document.querySelector('.brand');
+  const fullText = data.profile.title;
+  let currentText = '';
+  let cursorVisible = true;
+
+  function updateDisplay() {
+    brand.textContent = currentText + (cursorVisible ? '_' : '');
+  }
+
+  function blinkCursor() {
+    cursorVisible = !cursorVisible;
+    updateDisplay();
+  }
+
+  setInterval(blinkCursor, 500);
+
+  let index = 0;
+  let isDeleting = false;
+
+  function type() {
+    if (!isDeleting) {
+      currentText = fullText.slice(0, index + 1);
+      index++;
+      if (index === fullText.length) {
+        isDeleting = true;
+        setTimeout(type, 10000);
+        return;
+      }
+    } else {
+      currentText = fullText.slice(0, index);
+      index--;
+      if (index === 0) {
+        isDeleting = false;
+        setTimeout(type, 500);
+        return;
+      }
+    }
+    updateDisplay();
+    setTimeout(type, 100);
+  }
+
+  type();
+
+  // Typewriter for hero title
+  const heroTitle = document.querySelector('h1');
+  const heroFullText = data.profile.title;
+  let heroCurrentText = '';
+  let heroCursorVisible = true;
+
+  function updateHeroDisplay() {
+    heroTitle.textContent = heroCurrentText + (heroCursorVisible ? '_' : '');
+  }
+
+  function blinkHeroCursor() {
+    heroCursorVisible = !heroCursorVisible;
+    updateHeroDisplay();
+  }
+
+  setInterval(blinkHeroCursor, 500);
+
+  let heroIndex = 0;
+  let heroIsDeleting = false;
+
+  function heroType() {
+    if (!heroIsDeleting) {
+      heroCurrentText = heroFullText.slice(0, heroIndex + 1);
+      heroIndex++;
+      if (heroIndex === heroFullText.length) {
+        heroIsDeleting = true;
+        setTimeout(heroType, 10000);
+        return;
+      }
+    } else {
+      heroCurrentText = heroFullText.slice(0, heroIndex);
+      heroIndex--;
+      if (heroIndex === 0) {
+        heroIsDeleting = false;
+        setTimeout(heroType, 500);
+        return;
+      }
+    }
+    updateHeroDisplay();
+    setTimeout(heroType, 100);
+  }
+
+  heroType();
 })();
