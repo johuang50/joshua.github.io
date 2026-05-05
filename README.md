@@ -7,7 +7,7 @@ This is a dependency-free portfolio app built with static HTML, CSS, and browser
 - `index.html`: app shell.
 - `styles.css`: blue/black visual system and responsive layout.
 - `src/data.js`: portfolio content, projects, skills, timeline, FIRST media slots, hobbies.
-- `src/app.js`: rendering, skill filters, project demos, timer, and interactions.
+- `app.js`: rendering, skill filters, project demos, timer, and interactions.
 - `assets/`: local visual placeholders copied from public robotics/drill workspaces.
 
 ## Adding A Project
