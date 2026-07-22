@@ -14,6 +14,8 @@
     interval: null,
     running: false
   };
+  let typewriterInterval = null;
+  let typewriterTimeouts = [];
 
   const app = document.querySelector("#app");
 
@@ -90,7 +92,9 @@
       <section class="hero section" id="top">
         <div class="hero-copy">
           <p class="eyebrow">${escapeHtml(data.profile.location)}</p>
-          <h1>${escapeHtml(data.profile.title)}</h1>
+          <h1 class="typewriter-title" data-typewriter-text="${escapeHtml(data.profile.title)}" aria-label="${escapeHtml(data.profile.title)}">
+            <span class="typewriter-text">${escapeHtml(data.profile.title)}</span><span class="typewriter-cursor" aria-hidden="true">_</span>
+          </h1>
           <p class="hero-role">${escapeHtml(data.profile.role)}</p>
           <p class="hero-pitch">${escapeHtml(data.profile.pitch)}</p>
           <div class="hero-actions">
@@ -133,7 +137,7 @@
       <section class="section" id="experience">
         <div class="section-heading">
           <p class="eyebrow">Professional proof</p>
-          <h2>Internships with measurable outcomes</h2>
+          <h2>Engineering roles with measurable outcomes</h2>
         </div>
         <div class="experience-grid">
           ${data.experiences
@@ -214,7 +218,9 @@
   function renderProjectCard(project) {
     return `
       <article class="project-card" id="project-${escapeHtml(project.id)}">
-        <div class="project-media ${project.media.length ? "" : "is-placeholder"}">
+        <div class="project-media ${
+          project.media.length ? `media-${escapeHtml(project.media[0].fit || "cover")}` : "is-placeholder"
+        }">
           ${
             project.media[0]
               ? `<img src="${escapeHtml(project.media[0].src)}" alt="${escapeHtml(project.media[0].alt || project.title)}">`
@@ -698,6 +704,49 @@
         ${renderContact()}
       </main>
     `;
+    initTypewriter();
+  }
+
+  function clearTypewriterTimers() {
+    window.clearInterval(typewriterInterval);
+    typewriterInterval = null;
+    typewriterTimeouts.forEach((timeout) => window.clearTimeout(timeout));
+    typewriterTimeouts = [];
+  }
+
+  function scheduleTypewriter(callback, delay) {
+    const timeout = window.setTimeout(callback, delay);
+    typewriterTimeouts.push(timeout);
+  }
+
+  function initTypewriter() {
+    clearTypewriterTimers();
+    const title = document.querySelector("[data-typewriter-text]");
+    const output = title?.querySelector(".typewriter-text");
+    if (!title || !output) return;
+
+    const text = title.dataset.typewriterText || "";
+    const reduceMotion = window.matchMedia?.("(prefers-reduced-motion: reduce)")?.matches;
+    if (reduceMotion) {
+      output.textContent = text;
+      return;
+    }
+
+    const run = () => {
+      output.textContent = "";
+      let index = 0;
+      const typeNext = () => {
+        output.textContent = text.slice(0, index);
+        if (index <= text.length) {
+          index += 1;
+          scheduleTypewriter(typeNext, 90);
+        }
+      };
+      typeNext();
+    };
+
+    run();
+    typewriterInterval = window.setInterval(run, 10000);
   }
 
   function updateTimerDom() {

@@ -2,10 +2,10 @@ window.PORTFOLIO_DATA = {
   profile: {
     name: "Joshua Huang",
     title: "// joshua",
-    role: "Software engineer building practical tools across robotics, full-stack products, AI, and mobile.",
-    location: "University of Michigan CS, Ann Arbor",
+    role: "Software Engineer on Starship Design Software at SpaceX, building practical tools across design, manufacturing, robotics, AI, and full-stack products.",
+    location: "Starbase, TX | University of Michigan CSE graduate",
     pitch:
-      "I have been turning small frictions into software since block programming at age 10, Java and OOP at age 12, and production-minded tools by age 15. The thread through the work is simple: find the bottleneck, build the lever, measure the improvement.",
+      "I have been turning small frictions into software since block programming at age 10, Java and OOP at age 12, and production-minded tools by age 15. I am now a Computer Science and Engineering graduate from the University of Michigan and a Software Engineer for Starship Design Software at SpaceX.",
     links: [
       { label: "Email", href: "mailto:johuang50@gmail.com" },
       { label: "GitHub", href: "https://github.com/johuang50" },
@@ -14,8 +14,8 @@ window.PORTFOLIO_DATA = {
     stats: [
       { value: "Age 10", label: "Started with block programming" },
       { value: "Age 12", label: "Learned Java and OOP" },
-      { value: "Age 15", label: "Built exam and full-stack tools" },
-      { value: "4", label: "Software internships" }
+      { value: "CSE", label: "University of Michigan graduate" },
+      { value: "SpaceX", label: "Starship Design Software" }
     ],
     principles: [
       "Automate repetitive work",
@@ -28,8 +28,8 @@ window.PORTFOLIO_DATA = {
 
   education: {
     school: "University of Michigan",
-    degree: "Bachelor of Science and Engineering in Computer Science",
-    period: "May 2026",
+    degree: "Bachelor's graduate in Computer Science and Engineering (CSE)",
+    period: "Graduated May 2026",
     location: "Ann Arbor, MI",
     coursework: [
       "Data Structures and Algorithms",
@@ -48,6 +48,10 @@ window.PORTFOLIO_DATA = {
     { id: "automation", label: "Automation", group: "Product" },
     { id: "fullstack", label: "Full-stack", group: "Product" },
     { id: "testing", label: "Testing", group: "Engineering" },
+    { id: "designsoftware", label: "Design software", group: "Product" },
+    { id: "manufacturing", label: "Manufacturing software", group: "Product" },
+    { id: "plm", label: "PLM", group: "Product" },
+    { id: "cad", label: "CAD workflows", group: "Product" },
     { id: "html", label: "HTML", group: "Languages" },
     { id: "css", label: "CSS", group: "Languages" },
     { id: "javascript", label: "JavaScript", group: "Languages" },
@@ -122,6 +126,16 @@ window.PORTFOLIO_DATA = {
 
   experiences: [
     {
+      company: "SpaceX",
+      role: "Software Engineer, Starship Design Software",
+      period: "2026 - Present",
+      location: "Starbase, TX",
+      summary:
+        "Building software for Starship design, PLM, manufacturing planning, and automation workflows that help turn engineering intent into physical flight hardware.",
+      proof: ["Starship Design Software", "Design-to-manufacturing systems", "High-autonomy engineering at Starbase"],
+      skills: ["designsoftware", "manufacturing", "plm", "cad", "automation", "fullstack", "product"]
+    },
+    {
       company: "Siemens Digital Industries Software",
       role: "Software Engineering Intern",
       period: "May 2025 - August 2025",
@@ -129,7 +143,7 @@ window.PORTFOLIO_DATA = {
       summary:
         "Raised confidence in Teamcenter PLM lifecycle behavior through comprehensive unit and integration test work.",
       proof: ["35% test accuracy lift", "60% GTest coverage improvement in a rules engine"],
-      skills: ["testing", "gtest", "automation", "cpp", "git", "jira", "linux"]
+      skills: ["testing", "gtest", "automation", "cpp", "plm", "git", "jira", "linux"]
     },
     {
       company: "Starpath Robotics",
@@ -296,7 +310,7 @@ window.PORTFOLIO_DATA = {
         "Built as a good-Samaritan project: completely free, no freemium tiers, no ads, and no manipulative engagement loops. The public portfolio keeps implementation details private while showing the mission.",
       stack: ["Private implementation", "privacy-first product design", "ethical social product", "mobile/full-stack"],
       skills: ["product", "privacy", "fullstack", "mobile"],
-      media: [],
+      media: [{ type: "image", src: "assets/hk_icon.jpg", alt: "Handkerchief logo", fit: "contain" }],
       demo: null,
       private: true
     },
@@ -399,10 +413,16 @@ window.PORTFOLIO_DATA = {
     },
     {
       date: "2026",
-      title: "Chatter AI and graduation",
-      body: "LLM-assisted messaging app and expected University of Michigan CS graduation.",
+      title: "Chatter AI and CSE graduation",
+      body: "LLM-assisted messaging app and official University of Michigan Computer Science and Engineering graduation.",
       projectId: "chatter-ai",
       skills: ["llm", "swiftui", "aws", "postgres"]
+    },
+    {
+      date: "2026 - Present",
+      title: "SpaceX Starship Design Software",
+      body: "Started as a Software Engineer on Starship Design Software at SpaceX, working at Starbase, TX.",
+      skills: ["designsoftware", "manufacturing", "plm", "cad", "automation"]
     },
     {
       date: "2026",
